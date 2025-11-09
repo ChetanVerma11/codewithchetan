@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeWithChetan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body onload="
+  document.getElementById('ux').style.width='90%';
+  document.getElementById('graphic').style.width='80%';
+  document.getElementById('motion').style.width='70%';
+  document.getElementById('photo').style.width='85%';
+">
+
+  <header>
+    <div class='logo'>CodeWithChetan</div>
+    <nav>
+      <a href='index.html'>Home</a>
+      <a href='about.html'>About</a>
+      <a href='contact.html'>Contact</a>
+      <a href='login.html'>login</a>
+    </nav>
+    <button class='contact-btn' onclick="window.location='contact.html'">Contact Me</button>
+  </header>
+
+  <section class='hero'>
+    <div class='hero-text'>
+      <h1>Hi! I'm <span>Chetan Verma </span> -Aspiring Software Developer</h1>
+      <p>I create clean and elegant designs that help brands grow. Learning every day,
+         building practical projects, and striving for excellence is my mantra.</p>
+      <button onclick="window.location='about.html'">About Me </button>
+    </div>
+    <div class='hero-img'>
+      <img src="images/profile.jpeg" alt="designer">
+    </div>
+  </section>
+
+  <section class='skills'>
+    <h2>What My Skills Include</h2>
+    <div class='skill-item'>
+      <p>Problem Solving & Algorithms</p>
+      <div class='bar'><div class='fill' id='ux'></div></div>
+    </div>
+    <div class='skill-item'>
+      <p>Web Development</p>
+      <div class='bar'><div class='fill' id='graphic'></div></div>
+    </div>
+    <div class='skill-item'>
+      <p>Programming</p>
+      <div class='bar'><div class='fill' id='motion'></div></div>
+    </div>
+    <div class='skill-item'>
+      <p>UI/UX Design</p>
+      <div class='bar'><div class='fill' id='photo'></div></div>
+    </div>
+  </section>
+
+
+  <!-- Certificates Section -->
+<section id="certificates">
+  <h2>My Certificates</h2>
+  <div class="certificate-container">
+
+    <!-- Card 1 -->
+    <div class="certificate-card">
+      <img src="images/GenAi.jpeg" alt="Certificate 1">
+      <h3>Genrative AI</h3>
+      <p>Completed a comprehensive course on Generative AI covering foundation models, 
+        prompt engineering, and real-world applications.</p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="certificate-card">
+      <img src="images/machinelarning.jpeg" alt="Certificate 2">
+      <h3>Fundamentals of Machine Learning and Artificial Intelligence</h3>
+      <p>Earned a certificate in Fundamentals of Machine Learning, covering supervised and unsupervised learning,
+         regression, and classification algorithms.</p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="certificate-card">
+      <img src="images/comptativeprogramming.jpeg" alt="Certificate 3">
+      <h3>Competitive Programming</h3>
+      <p>Earned a certification in Competitive Programming, focusing on algorithmic problem-solving, data structures, and coding efficiency.
+        </p>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="certificate-card">
+      <img src="images/c++.jpeg" alt="Certificate 4">
+      <h3>C++ Essentials</h3>
+      <p>Completed a certified course in C++ programming, mastering core concepts such as object-oriented design, data structures,
+         and algorithms.</p>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="certificate-card">
+      <img src="images/jobsimulation.jpeg" alt="Certificate 5">
+      <h3>Cybersecurity Analyst job Simulation</h3>
+      <p>Successfully completed a Cybersecurity job simulation focused on threat detection, vulnerability assessment, and incident response.
+        </p>
+    </div>
+
+  </div>
+</section>
+
+
+  <footer>
+    <p>Follow Me on Social Media</p>
+    <div class='socials'>
+      <a href='https://www.linkedin.com/in/chetanverma11?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app' onclick='alert("Opening LinkedIn...")'>LinkedIn</a>
+      <a href='https://www.instagram.com/chetanverma11009?utm_source=qr&igsh=MXVnbGZtNzRoNG4zbw==' onclick='alert("Opening Instagram...")'>Instagram</a>
+      <a href='https://youtube.com/channel/UCNrYocHUMoSUPgGmJIAnILw/Cheta%C3%B1Verma11009?si=iHNGN-F45Tmb5R3V' onclick='alert("Opening Youtube...")'>Youtube</a>
+      <a href='#' onclick='alert("Opening Twitter...")'>Twitter</a>
+    </div>
+    <p style='margin-top:15px;'>© 2025 CodeWithChetan. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

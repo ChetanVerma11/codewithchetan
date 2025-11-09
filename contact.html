@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeWithChetan</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script>
+    (function(){
+      emailjs.init("Brvo-EnZoQHVAPYvo"); // replace with your EmailJS key
+    })();
+  </script>
+</head>
+<body>
+
+  <header>
+    <div class='logo'>CodeWithChetan</div>
+    <nav>
+      <a href='index.html'>Home</a>
+      <a href='about.html'>About</a>
+       <a href='contact.html'>Contact</a>
+      <a href='login.html'>login</a>
+    </nav>
+  </header>
+
+  <section class="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm" onsubmit="
+      event.preventDefault();
+      emailjs.sendForm('service_tl1z6sd','service_tl1z6sd',this)
+      .then(function(){ alert('Message sent successfully!'); }, function(){ alert('Failed to send message.'); });
+    ">
+      <input type='text' name='name' placeholder='Your Name' required>
+      <input type='email' name='email' placeholder='Your Email' required>
+      <textarea name='message' placeholder='Your Message' required></textarea>
+      <button type='submit'>Send Message</button>
+    </form>
+  </section>
+
+</body>
+</html>

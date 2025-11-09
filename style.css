@@ -1,0 +1,328 @@
+/* ==================== GLOBAL STYLES ==================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  color: #222;
+  overflow-x: hidden;
+}
+
+/* ==================== HEADER ==================== */
+header {
+  width: 100%;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 999;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 1.5rem;
+  color: #000;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  transition: 0.3s ease;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  position: relative;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background: #ffcb00;
+  transition: 0.3s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+.contact-btn {
+  background: #000;
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-btn:hover {
+  background: #ffcb00;
+  color: #000;
+}
+
+/* Hamburger menu (hidden by default) */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+.menu-toggle span {
+  background: #000;
+  height: 3px;
+  width: 25px;
+  margin: 4px 0;
+  border-radius: 3px;
+}
+
+/* ==================== HERO SECTION ==================== */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 120px 8% 80px;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero-text span {
+  color: #ffcb00;
+}
+
+.hero-text p {
+  margin: 15px 0;
+  color: #555;
+  line-height: 1.6;
+}
+
+.hero-text button {
+  background: #ffcb00;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.hero-text button:hover {
+  background: #000;
+  color: #fff;
+}
+
+.hero-img {
+  max-width: 20%;
+}
+.hero-img img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+/* ==================== SKILLS SECTION ==================== */
+.skills {
+  padding: 80px 8%;
+  background: #fafafa;
+}
+.skills h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+.skill-item {
+  margin: 20px 0;
+}
+.skill-item p {
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+.bar {
+  height: 8px;
+  width: 100%;
+  background: #eee;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.fill {
+  height: 100%;
+  background: #ffcb00;
+  border-radius: 10px;
+  width: 0;
+  transition: width 1s;
+}
+
+/* ==================== CONTACT SECTION ==================== */
+.contact {
+  padding: 80px 8%;
+  text-align: center;
+}
+.contact h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+.contact form {
+  max-width: 500px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.contact input, .contact textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: inherit;
+}
+.contact button {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+.contact button:hover {
+  background: #ffcb00;
+  color: #000;
+}
+
+/* ==================== FOOTER ==================== */
+footer {
+  padding: 40px 8%;
+  background: #000;
+  color: #fff;
+  text-align: center;
+}
+footer .socials a {
+  color: #ffcb00;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: 600;
+}
+footer .socials a:hover {
+  text-decoration: underline;
+}
+
+/* ==================== RESPONSIVE DESIGN ==================== */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .hero-text, .hero-img {
+    max-width: 100%;
+  }
+  nav {
+    display: none;
+    flex-direction: column;
+    background: #fff;
+    position: absolute;
+    top: 70px;
+    right: 8%;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  }
+  nav a {
+    margin: 15px 0;
+    display: block;
+    text-align: center;
+  }
+  .menu-toggle {
+    display: flex;
+  }
+  nav.active {
+    display: flex;
+  }
+}
+
+
+
+/* Certificates Section */
+#certificates {
+  padding: 50px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+#certificates h2 {
+  font-size: 2em;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+.certificate-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.certificate-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  width: 250px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.certificate-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.certificate-card h3 {
+  margin: 15px 0 5px 0;
+  color: #333;
+}
+
+.certificate-card p {
+  font-size: 0.9em;
+  color: #555;
+}
+
+/* Hover effect */
+.certificate-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 12px rgba(0,0,0,0.15);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .certificate-card {
+    width: 45%;
+  }
+}
+
+@media (max-width: 480px) {
+  .certificate-card {
+    width: 100%;
+  }
+}
